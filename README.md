@@ -55,7 +55,7 @@ Hands-on experience from my work as an IT Technician:
 
 ---
 
-![snake animation](https://github.com/betaniapavlowski/betaniapavlowski/blob/output/github-contribution-grid-snake2.svg)
+![snake animation](https://raw.githubusercontent.com/betaniapavlowski/betaniapavlowski/output/github-contribution-grid-snake2.svg)
 
 ---
 

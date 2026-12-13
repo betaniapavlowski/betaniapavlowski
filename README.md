@@ -5,7 +5,7 @@ I'm a student at **42 Porto** and I work as an **IT Technician**. I'm a technolo
 
 - 🔭 Currently working on: 42 Common Core – Milestone 3 (**Codexion** in C, **Fly-in** and **Call Me Maybe** in Python)
 - 💼 At work: IT support, Windows troubleshooting, Windows Server and Active Directory
-- 🎓 Completed the Computer Science Technician course at **IEFP**
+- 🎓 Completed the IT Technician course at **IEFP**
 - 🥈 Vita4All — finalist project at **Tecstorm 2026**
 - 🧡 Participant of the **Geek Girls Mentorship Program**, 9th edition
 - 🌱 Learning at the moment: Python
@@ -55,7 +55,7 @@ Hands-on experience from my work as an IT Technician:
 
 ---
 
-![snake animation](https://raw.githubusercontent.com/betaniapavlowski/betaniapavlowski/output/github-contribution-grid-snake2.svg)
+![snake animation](https://raw.githubusercontent.com/betaniapavlowski/betaniapavlowski/output/github-contribution-grid-snake2.svg?v=2)
 
 ---
 

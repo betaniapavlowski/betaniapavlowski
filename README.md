@@ -49,8 +49,13 @@ Hands-on experience from my work as an IT Technician:
 
 ### 📊 My Statistics
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bpavlows&theme=dracula&hide_border=true" alt="GitHub Streak" height="150" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=betaniapavlowski&theme=dracula&hide_border=true" alt="GitHub Streak" height="150" />
+  <img src="./profile/stats.svg" alt="Stats" height="150" />
 </p>
+
+---
+
+![snake animation](https://github.com/betaniapavlowski/betaniapavlowski/blob/output/github-contribution-grid-snake2.svg)
 
 ---
 
